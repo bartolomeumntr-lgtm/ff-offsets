@@ -1,0 +1,26 @@
+{
+  "version": "3.108.1",
+  "updatedAt": "2025-01-20T10:00:00Z",
+  "ffNormal": {
+    "minVersion": "1.108.0",
+    "maxVersion": "1.108.9",
+    "playerBase": 27437952,
+    "hitboxCapsule": 72,
+    "capsuleHeight": 20,
+    "capsuleRadius": 16,
+    "capsuleOffsetY": 24,
+    "libName": "libil2cpp.so",
+    "signature": "7F454C46"
+  },
+  "ffMax": {
+    "minVersion": "2.108.0",
+    "maxVersion": "2.108.9",
+    "playerBase": 27588320,
+    "hitboxCapsule": 72,
+    "capsuleHeight": 20,
+    "capsuleRadius": 16,
+    "capsuleOffsetY": 24,
+    "libName": "libil2cpp.so",
+    "signature": "7F454C46"
+  }
+}
